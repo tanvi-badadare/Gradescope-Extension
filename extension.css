@@ -1,0 +1,429 @@
+/* Gradescope Auto-Fill Extension - CSS Styles */
+
+/* Processing Indicator */
+.processing-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.processing-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #0095ff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.processing-content h3 {
+    color: #333;
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+.processing-content p {
+    color: #666;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* Success Message */
+.success-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border: 2px solid #28a745;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 10001;
+    max-width: 350px;
+    animation: slideInRight 0.3s ease-out;
+}
+
+.success-content {
+    padding: 20px;
+}
+
+.success-content h3 {
+    color: #28a745;
+    margin-bottom: 12px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.success-content h3::before {
+    content: "✅";
+    margin-right: 8px;
+}
+
+.success-content p {
+    color: #555;
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.success-content ul {
+    margin: 12px 0;
+    padding-left: 20px;
+}
+
+.success-content li {
+    color: #555;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+/* Error Message */
+.error-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border: 2px solid #dc3545;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 10001;
+    max-width: 350px;
+    animation: slideInRight 0.3s ease-out;
+}
+
+.error-content {
+    padding: 20px;
+}
+
+.error-content h3 {
+    color: #dc3545;
+    margin-bottom: 12px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.error-content h3::before {
+    content: "❌";
+    margin-right: 8px;
+}
+
+.error-content p {
+    color: #555;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Auto-Fill Prompt */
+.auto-fill-prompt {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    z-index: 10002;
+    max-width: 450px;
+    width: 90%;
+    animation: scaleIn 0.3s ease-out;
+}
+
+.auto-fill-content {
+    padding: 30px;
+    text-align: center;
+}
+
+.auto-fill-content h3 {
+    color: #0095ff;
+    margin-bottom: 16px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.auto-fill-content p {
+    color: #555;
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.auto-fill-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.auto-fill-buttons .btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-width: 120px;
+}
+
+.auto-fill-buttons .btn-primary {
+    background: #0095ff;
+    color: white;
+}
+
+.auto-fill-buttons .btn-primary:hover {
+    background: #007acc;
+}
+
+.auto-fill-buttons .btn-secondary {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.auto-fill-buttons .btn-secondary:hover {
+    background: #e0e0e0;
+}
+
+/* Auto-Fill Complete Message */
+.auto-fill-complete {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10002;
+}
+
+.complete-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+}
+
+.complete-content h3 {
+    color: #28a745;
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+.complete-content p {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.complete-content ul {
+    margin: 16px 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.complete-content li {
+    color: #555;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.complete-content button {
+    margin-top: 16px;
+    padding: 10px 20px;
+    background: #0095ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.complete-content button:hover {
+    background: #007acc;
+}
+
+/* Confidence Badge */
+.confidence-badge {
+    background: #28a745;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 10px;
+    margin-left: 8px;
+    font-weight: 600;
+}
+
+/* Question Indicator */
+.question-indicator {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    background: #0095ff !important;
+    color: white !important;
+    padding: 4px 8px !important;
+    border-radius: 12px !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+    z-index: 10 !important;
+}
+
+.question-count {
+    color: white !important;
+}
+
+/* Mapping Badge */
+.mapping-badge {
+    background: #0095ff !important;
+    color: white !important;
+    padding: 2px 6px !important;
+    border-radius: 10px !important;
+    font-size: 10px !important;
+    margin-left: 8px !important;
+    font-weight: 500 !important;
+}
+
+/* Auto-Fill Button */
+#auto-fill-btn {
+    background: #6f42c1;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 12px;
+}
+
+#auto-fill-btn:hover {
+    background: #5a32a3;
+    transform: translateY(-1px);
+}
+
+#auto-fill-btn i {
+    font-size: 16px;
+}
+
+/* Animations */
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .auto-fill-prompt,
+    .auto-fill-complete {
+        width: 95%;
+        max-width: none;
+        margin: 20px;
+    }
+    
+    .auto-fill-content,
+    .complete-content {
+        padding: 20px;
+    }
+    
+    .auto-fill-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .auto-fill-buttons .btn {
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    .success-message,
+    .error-message {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .processing-content,
+    .success-content,
+    .error-content,
+    .auto-fill-content,
+    .complete-content {
+        background: #2d3748;
+        color: #e2e8f0;
+    }
+    
+    .processing-content h3,
+    .auto-fill-content h3,
+    .complete-content h3 {
+        color: #e2e8f0;
+    }
+    
+    .processing-content p,
+    .auto-fill-content p,
+    .complete-content p,
+    .success-content p,
+    .error-content p,
+    .success-content li,
+    .complete-content li {
+        color: #a0aec0;
+    }
+    
+    .auto-fill-buttons .btn-secondary {
+        background: #4a5568;
+        color: #e2e8f0;
+    }
+    
+    .auto-fill-buttons .btn-secondary:hover {
+        background: #2d3748;
+    }
+}

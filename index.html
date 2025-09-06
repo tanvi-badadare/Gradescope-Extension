@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradescope - Select Pages Interface</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="https://cdn.gradescope.com/assets/logo/logo_endorsed-ea37018bcd9aefba905d7cf51c16e0979ca8d5eb43fae7c26a66230fc01e285b.svg" alt="Gradescope">
+                </div>
+                <button class="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <div class="sidebar-content">
+                <h2 class="course-title">STATS 67 LEC A: INTRO PROB&STAT/CS</h2>
+                <ul class="sidebar-menu">
+                    <li><a href="#"><i class="fas fa-tasks"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-repeat"></i> Regrade Requests</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="header">
+                <h1>Homework 1 - Assign Questions and Pages</h1>
+                <p class="submission-info">Submitted at: April 8, 10:52 AM</p>
+                <p class="instructions">Select questions and pages to indicate where your responses are located.</p>
+            </div>
+
+            <div class="content-wrapper">
+                <!-- Question Outline -->
+                <section class="question-outline">
+                    <h2>Question Outline</h2>
+                    <div class="questions-list">
+                        <div class="question-item" data-question="1">
+                            <span class="question-number">1</span>
+                            <span class="question-title">Question 1</span>
+                            <span class="question-points">12.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="2">
+                            <span class="question-number">2</span>
+                            <span class="question-title">Question 2</span>
+                            <span class="question-points">8.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="3">
+                            <span class="question-number">3</span>
+                            <question-title">Question 3</span>
+                            <span class="question-points">6.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="4">
+                            <span class="question-number">4</span>
+                            <span class="question-title">Question 4</span>
+                            <span class="question-points">10.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="5">
+                            <span class="question-number">5</span>
+                            <span class="question-title">Question 5</span>
+                            <span class="question-points">12.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="6">
+                            <span class="question-number">6</span>
+                            <span class="question-title">Question 6</span>
+                            <span class="question-points">6.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="7">
+                            <span class="question-number">7</span>
+                            <span class="question-title">Question 7</span>
+                            <span class="question-points">3.0 pts</span>
+                        </div>
+                        <div class="question-item" data-question="8">
+                            <span class="question-number">8</span>
+                            <span class="question-title">Question 8</span>
+                            <span class="question-points">11.0 pts</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pages Grid -->
+                <section class="pages-section">
+                    <h2>Submission Pages</h2>
+                    <div class="pages-grid">
+                        <div class="page-thumbnail" data-page="1">
+                            <div class="page-image">
+                                <span class="page-number">1</span>
+                            </div>
+                            <div class="page-controls">
+                                <button class="btn-remove"><i class="fas fa-times"></i></button>
+                                <button class="btn-rotate"><i class="fas fa-repeat"></i></button>
+                                <button class="btn-zoom"><i class="fas fa-search-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="page-thumbnail" data-page="2">
+                            <div class="page-image">
+                                <span class="page-number">2</span>
+                            </div>
+                            <div class="page-controls">
+                                <button class="btn-remove"><i class="fas fa-times"></i></button>
+                                <button class="btn-rotate"><i class="fas fa-repeat"></i></button>
+                                <button class="btn-zoom"><i class="fas fa-search-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="page-thumbnail" data-page="3">
+                            <div class="page-image">
+                                <span class="page-number">3</span>
+                            </div>
+                            <div class="page-controls">
+                                <button class="btn-remove"><i class="fas fa-times"></i></button>
+                                <button class="btn-rotate"><i class="fas fa-repeat"></i></button>
+                                <button class="btn-zoom"><i class="fas fa-search-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="page-thumbnail" data-page="4">
+                            <div class="page-image">
+                                <span class="page-number">4</span>
+                            </div>
+                            <div class="page-controls">
+                                <button class="btn-remove"><i class="fas fa-times"></i></button>
+                                <button class="btn-rotate"><i class="fas fa-repeat"></i></button>
+                                <button class="btn-zoom"><i class="fas fa-search-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="page-thumbnail" data-page="5">
+                            <div class="page-image">
+                                <span class="page-number">5</span>
+                            </div>
+                            <div class="page-controls">
+                                <button class="btn-remove"><i class="fas fa-times"></i></button>
+                                <button class="btn-rotate"><i class="fas fa-repeat"></i></button>
+                                <button class="btn-zoom"><i class="fas fa-search-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Action Bar -->
+            <div class="action-bar">
+                <div class="action-info">Select a question or a page.</div>
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" disabled>Assign Pages Sequentially</button>
+                    <button class="btn btn-primary" disabled>Submit</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

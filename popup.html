@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradescope Auto-Fill</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <div class="popup-header">
+            <div class="logo">
+                <i class="fas fa-magic"></i>
+                <span>Gradescope Auto-Fill</span>
+            </div>
+            <div class="version">v1.0.0</div>
+        </div>
+
+        <!-- Status Section -->
+        <div class="status-section">
+            <div class="status-indicator" id="status-indicator">
+                <div class="status-dot"></div>
+                <span class="status-text">Checking...</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="popup-content">
+            <!-- Current Page Info -->
+            <div class="info-card">
+                <h3><i class="fas fa-info-circle"></i> Current Page</h3>
+                <p id="current-page">Detecting...</p>
+            </div>
+
+            <!-- Question Detection Info -->
+            <div class="info-card" id="questions-card" style="display: none;">
+                <h3><i class="fas fa-question-circle"></i> Detected Questions</h3>
+                <div class="questions-summary">
+                    <div class="question-count">
+                        <span class="count" id="question-count">0</span>
+                        <span class="label">Questions</span>
+                    </div>
+                    <div class="page-count">
+                        <span class="count" id="page-count">0</span>
+                        <span class="label">Pages</span>
+                    </div>
+                </div>
+                <div class="confidence-info">
+                    <span class="confidence-label">Avg Confidence:</span>
+                    <span class="confidence-value" id="avg-confidence">0%</span>
+                </div>
+            </div>
+
+            <!-- Question Mapping Input -->
+            <div class="info-card">
+                <h3><i class="fas fa-map-marked-alt"></i> Question Mapping</h3>
+                <p class="mapping-help">Map questions to pages using the table below</p>
+                <div class="mapping-table-container">
+                    <div class="mapping-table">
+                        <div class="mapping-row header">
+                            <span>Question</span>
+                            <span>Pages</span>
+                        </div>
+                        <div class="mapping-row" data-q="1">
+                            <span>Q1</span>
+                            <input type="text" placeholder="1" class="page-input" data-question="1">
+                        </div>
+                        <div class="mapping-row" data-q="2">
+                            <span>Q2</span>
+                            <input type="text" placeholder="1" class="page-input" data-question="2">
+                        </div>
+                        <div class="mapping-row" data-q="3">
+                            <span>Q3</span>
+                            <input type="text" placeholder="1" class="page-input" data-question="3">
+                        </div>
+                        <div class="mapping-row" data-q="4">
+                            <span>Q4</span>
+                            <input type="text" placeholder="1,2" class="page-input" data-question="4">
+                        </div>
+                        <div class="mapping-row" data-q="5">
+                            <span>Q5</span>
+                            <input type="text" placeholder="2" class="page-input" data-question="5">
+                        </div>
+                        <div class="mapping-row" data-q="6">
+                            <span>Q6</span>
+                            <input type="text" placeholder="3" class="page-input" data-question="6">
+                        </div>
+                        <div class="mapping-row" data-q="7">
+                            <span>Q7</span>
+                            <input type="text" placeholder="3" class="page-input" data-question="7">
+                        </div>
+                        <div class="mapping-row" data-q="8">
+                            <span>Q8</span>
+                            <input type="text" placeholder="4" class="page-input" data-question="8">
+                        </div>
+                    </div>
+                    <div class="mapping-help-text">
+                        <small>Enter page numbers separated by commas (e.g., "1,2" for multiple pages)</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="actions-section">
+                <button class="btn btn-primary" id="auto-fill-btn" disabled>
+                    <i class="fas fa-magic"></i>
+                    Auto-Fill Interface
+                </button>
+                
+                <button class="btn btn-primary" id="sidebar-btn">
+                    <i class="fas fa-upload"></i>
+                    Upload PDF/Images
+                </button>
+                
+                <button class="btn btn-secondary" id="refresh-btn">
+                    <i class="fas fa-sync-alt"></i>
+                    Refresh Status
+                </button>
+            </div>
+
+            <!-- Settings -->
+            <div class="settings-section">
+                <h3><i class="fas fa-cog"></i> Settings</h3>
+                <div class="setting-item">
+                    <label for="auto-detect">Auto-detect questions</label>
+                    <input type="checkbox" id="auto-detect" checked>
+                </div>
+                <div class="setting-item">
+                    <label for="show-prompts">Show auto-fill prompts</label>
+                    <input type="checkbox" id="show-prompts" checked>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="popup-footer">
+            <div class="footer-links">
+                <a href="#" id="help-link">Help</a>
+                <span class="separator">•</span>
+                <a href="#" id="feedback-link">Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
