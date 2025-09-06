@@ -1,0 +1,40 @@
+# Sensitive files
+composite-shard-470010-i5-3a9d5071706c.json
+*.json
+!manifest.json
+
+# Large binary files
+*.traineddata
+eng.traineddata
+equ.traineddata
+
+# Python virtual environment
+ocr_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
